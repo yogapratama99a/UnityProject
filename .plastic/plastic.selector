@@ -1,0 +1,4 @@
+repository "logic_game/logic_game@18968321243062@cloud"
+  path "/"
+    br "/main"
+    co "/main"
